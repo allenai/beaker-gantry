@@ -1,5 +1,3 @@
 # CLAUDE.md
 
-The conventions shared across ReOps repos apply here.
-
-@REOPS_CONTRIBUTING.md
+@REOPS_CONTRIBUTING.md holds the conventions shared across ReOps repos. Follow them.
